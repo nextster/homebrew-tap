@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tolk" do
-  version "0.1.0-beta.11"
-  sha256 "71a6e1b75b8caad27bd13ce1f88183e14e74cb423a7c2a13d5356887107d75e6"
+  version "0.1.0-beta.12"
+  sha256 "14c48beb72aec6b7951d7b8bca5e7594084811e56bf4a7520cb58fb5b4268204"
 
   url "https://github.com/nextster/tolk-releases/releases/download/v#{version}/Tolk-0.1.0.dmg"
   name "Tolk"
