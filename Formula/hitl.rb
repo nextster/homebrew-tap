@@ -1,8 +1,8 @@
 class Hitl < Formula
   desc "Agent plans, questions and results, answered by a person in one window on the Mac"
   homepage "https://github.com/nextster/hitl-releases"
-  url "https://github.com/nextster/hitl-releases/releases/download/v0.2.1/hitl-0.2.1.tar.gz"
-  sha256 "55cd591054d4d2ae73b2e1cca48074d379ffb9bbe5242ca2993af55f274da69b"
+  url "https://github.com/nextster/hitl-releases/releases/download/v0.2.2/hitl-0.2.2.tar.gz"
+  sha256 "d704a54d293935921d394fe30e32586b18900b157ef190a7a0d4f8548768b07f"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -25,6 +25,6 @@ class Hitl < Formula
   end
 
   test do
-    assert_match "hitl 0.2.1", shell_output("#{bin}/hitl --version")
+    assert_match "hitl 0.2.2", shell_output("#{bin}/hitl --version")
   end
 end
